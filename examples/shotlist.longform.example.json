@@ -1,0 +1,38 @@
+{
+  "size": "1920x1080",
+  "fps": 15,
+  "crf": 23,
+  "preset": "veryfast",
+  "upscale": 3,
+  "crossfade": 1.5,
+  "audio": "audio/narration.mp3",
+  "shots": [
+    {
+      "image": "plates/ch1-a.png",
+      "duration": 90,
+      "zoom_from": 1.00,
+      "zoom_to": 1.09,
+      "pan": "none",
+      "ease": "linear",
+      "note": "plate holds for a minute and a half, one slow push that ends on the last frame"
+    },
+    {
+      "image": "plates/ch1-b.png",
+      "duration": 120,
+      "zoom_from": 1.12,
+      "zoom_to": 1.12,
+      "pan": "left",
+      "ease": "linear",
+      "note": "same chapter, different axis: lateral drift instead of a push"
+    },
+    {
+      "image": "plates/ch1-c.png",
+      "duration": 105,
+      "zoom_from": 1.10,
+      "zoom_to": 1.00,
+      "pan": "none",
+      "ease": "linear",
+      "note": "pull out to close the chapter, then dissolve into the next"
+    }
+  ]
+}
