@@ -113,3 +113,7 @@ See `CONTRIBUTING.md`. Small, specific contributions are the useful ones: a styl
 ## License
 
 MIT. See `LICENSE`.
+
+## Author
+
+Febi Limaseputra
