@@ -1,0 +1,86 @@
+{
+  "size": "1080x1920",
+  "fps": 30,
+  "crf": 20,
+  "preset": "medium",
+  "upscale": 3,
+  "crossfade": 0.0,
+  "audio": "audio/voice.mp3",
+  "shots": [
+    {
+      "image": "plates/01-hero.png",
+      "duration": 2.5,
+      "zoom_from": 1.10,
+      "zoom_to": 1.02,
+      "pan": "none",
+      "ease": "smooth",
+      "note": "hook: product low angle, pull back so the shape reads at phone size"
+    },
+    {
+      "image": "plates/02-room.png",
+      "duration": 4.0,
+      "zoom_from": 1.00,
+      "zoom_to": 1.06,
+      "pan": "none",
+      "note": "context: wide, slow push into the room"
+    },
+    {
+      "image": "plates/03-hands.png",
+      "duration": 5.5,
+      "zoom_from": 1.08,
+      "zoom_to": 1.02,
+      "pan": "none",
+      "note": "proof: hands at work, no face, slow pull out"
+    },
+    {
+      "image": "plates/04-texture.png",
+      "duration": 4.5,
+      "zoom_from": 1.00,
+      "zoom_to": 1.07,
+      "pan": "none",
+      "note": "detail: texture insert, push in"
+    },
+    {
+      "image": "plates/05-character.png",
+      "duration": 6.0,
+      "zoom_from": 1.05,
+      "zoom_to": 1.05,
+      "pan": "right",
+      "ease": "linear",
+      "note": "human beat: lateral drift, needs zoom above 1.0 to have room"
+    },
+    {
+      "image": "plates/06-panel.png",
+      "duration": 5.0,
+      "zoom_from": 1.00,
+      "zoom_to": 1.05,
+      "pan": "none",
+      "note": "product on a dark panel, gentle push"
+    },
+    {
+      "image": "plates/07-wide.png",
+      "duration": 5.5,
+      "zoom_from": 1.06,
+      "zoom_to": 1.00,
+      "pan": "none",
+      "note": "breath: wide plate, pull out to give the eye room"
+    },
+    {
+      "image": "plates/08-hero-tight.png",
+      "duration": 6.0,
+      "zoom_from": 1.00,
+      "zoom_to": 1.04,
+      "pan": "none",
+      "note": "closing image, same subject as shot 1 but closer"
+    },
+    {
+      "image": "plates/09-cta.png",
+      "duration": 6.0,
+      "zoom_from": 1.00,
+      "zoom_to": 1.03,
+      "pan": "none",
+      "ease": "out",
+      "note": "call to action, hold to the end, no cut away"
+    }
+  ]
+}
