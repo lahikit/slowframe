@@ -1,0 +1,17 @@
+# renders and intermediates
+out/
+work/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# python
+__pycache__/
+*.pyc
+
+# editors and OS
+.DS_Store
+.idea/
+.vscode/
